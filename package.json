@@ -41,7 +41,7 @@
     "clsx": "^2.1.1",
     "cmdk": "^1.1.1",
     "convex": "^1.31.7",
-    "convex-helpers": "^0.1.123",
+    "convex-helpers": "^0.1.132",
     "framer-motion": "^12.31.0",
     "http-proxy": "^1.18.1",
     "lucide-react": "^0.563.0",
