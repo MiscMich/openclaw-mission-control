@@ -40,7 +40,7 @@
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "cmdk": "^1.1.1",
-    "convex": "^1.31.7",
+    "convex": "^1.48.0",
     "convex-helpers": "^0.1.123",
     "framer-motion": "^12.31.0",
     "http-proxy": "^1.18.1",
